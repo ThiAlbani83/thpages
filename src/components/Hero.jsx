@@ -37,16 +37,16 @@ const Hero = () => {
       <div className="absolute inset-0 bg-grid-pattern opacity-10"></div>
 
       {/* Animated Background Circles */}
-      <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
-      <div className="absolute top-40 right-10 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
-      <div className="absolute bottom-20 left-1/2 w-72 h-72 bg-cyan-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
+      <div className="absolute top-20 left-10 w-72 h-72 bg-[#2780da] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+      <div className="absolute top-40 right-10 w-72 h-72 bg-[#f35f36] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+      <div className="absolute bottom-20 left-1/2 w-72 h-72 bg-[#38c2f3] rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
 
       {/* Floating Tech Words */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {techWords.map((word, index) => (
           <div
             key={word}
-            className="absolute text-blue-400/10 font-bold text-xl md:text-2xl animate-float"
+            className="absolute text-[#38c2f3]/10 font-bold text-xl md:text-2xl animate-float"
             style={{
               top: `${Math.random() * 80 + 10}%`,
               left: `${Math.random() * 80 + 10}%`,
@@ -65,14 +65,14 @@ const Hero = () => {
           {/* Left Content */}
           <div className="text-white z-10">
             <div className="inline-block mb-4">
-              <span className="bg-blue-500/20 text-blue-300 px-4 py-2 rounded-full text-sm font-semibold border border-blue-500/30">
+              <span className="bg-[#2780da]/20 text-[#38c2f3] px-4 py-2 rounded-full text-sm font-semibold border border-[#2780da]/30">
                 🚀 Desenvolvimento Web Profissional
               </span>
             </div>
 
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
               Transforme sua
-              <span className="bg-linear-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-[#2780da] to-[#38c2f3] bg-clip-text text-transparent">
                 {" "}
                 ideia{" "}
               </span>
@@ -103,15 +103,15 @@ const Hero = () => {
             {/* Stats */}
             <div className="grid grid-cols-3 gap-8">
               <div>
-                <div className="text-3xl font-bold text-blue-400">50+</div>
+                <div className="text-3xl font-bold text-[#38c2f3]">50+</div>
                 <div className="text-gray-400 text-sm">Projetos</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-blue-400">100%</div>
+                <div className="text-3xl font-bold text-[#38c2f3]">100%</div>
                 <div className="text-gray-400 text-sm">Satisfação</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-blue-400">24/7</div>
+                <div className="text-3xl font-bold text-[#38c2f3]">24/7</div>
                 <div className="text-gray-400 text-sm">Suporte</div>
               </div>
             </div>
@@ -198,10 +198,10 @@ const Hero = () => {
               </div>
 
               {/* Floating Elements */}
-              <div className="absolute -top-4 -right-4 bg-linear-to-r from-blue-500 to-cyan-500 text-white px-4 py-2 rounded-lg shadow-lg text-sm font-semibold animate-bounce">
+              <div className="absolute -top-4 -right-4 bg-linear-to-r from-[#2780da] to-[#38c2f3] text-white px-4 py-2 rounded-lg shadow-lg text-sm font-semibold animate-bounce">
                 100% Responsivo
               </div>
-              <div className="absolute -bottom-4 -left-4 bg-linear-to-r from-purple-500 to-pink-500 text-white px-4 py-2 rounded-lg shadow-lg text-sm font-semibold animate-bounce animation-delay-1000">
+              <div className="absolute -bottom-4 -left-4 bg-linear-to-r from-[#f35f36] to-[#f9b121] text-white px-4 py-2 rounded-lg shadow-lg text-sm font-semibold animate-bounce animation-delay-1000">
                 Alta Performance
               </div>
             </div>

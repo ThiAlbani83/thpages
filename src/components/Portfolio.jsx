@@ -193,12 +193,12 @@ const Portfolio = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <span className="inline-block bg-purple-500/20 text-purple-400 px-4 py-2 rounded-full text-sm font-semibold mb-4 border border-purple-500/30">
+          <span className="inline-block bg-[#f9b121]/20 text-[#f9b121] px-4 py-2 rounded-full text-sm font-semibold mb-4 border border-[#f9b121]/30">
             Portfolio
           </span>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Projetos que
-            <span className="bg-linear-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-[#f35f36] to-[#f9b121] bg-clip-text text-transparent">
               {" "}
               geram resultados
             </span>
@@ -217,8 +217,8 @@ const Portfolio = () => {
               onClick={() => setActiveFilter(category)}
               className={`px-6 py-2 rounded-full font-medium transition-all duration-300 ${
                 activeFilter === category
-                  ? "bg-linear-to-r from-purple-600 to-pink-600 text-white shadow-lg scale-105"
-                  : "bg-slate-700 text-gray-300 border border-slate-600 hover:border-purple-500 hover:text-purple-400"
+                  ? "bg-linear-to-r from-[#f35f36] to-[#f9b121] text-white shadow-lg scale-105"
+                  : "bg-slate-700 text-gray-300 border border-slate-600 hover:border-[#f9b121] hover:text-[#f9b121]"
               }`}
             >
               {category === "all" ? "Todos" : category}
@@ -247,7 +247,7 @@ const Portfolio = () => {
                   <div className="absolute inset-0 flex items-center justify-center">
                     <button
                       onClick={() => openProjectModal(project)}
-                      className="px-6 py-3 bg-white text-gray-900 rounded-lg font-semibold transform translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300 hover:bg-purple-600 hover:text-white"
+                      className="px-6 py-3 bg-white text-gray-900 rounded-lg font-semibold transform translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300 hover:bg-[#f35f36] hover:text-white"
                     >
                       Ver Projeto
                     </button>
@@ -264,7 +264,7 @@ const Portfolio = () => {
 
               {/* Content */}
               <div className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-purple-600 transition-colors duration-300">
+                <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-[#f35f36] transition-colors duration-300">
                   {project.title}
                 </h3>
 
@@ -286,7 +286,7 @@ const Portfolio = () => {
               </div>
 
               {/* Bottom Accent Line */}
-              <div className="h-1 bg-linear-to-r from-purple-600 to-pink-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+              <div className="h-1 bg-linear-to-r from-[#f35f36] to-[#f9b121] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
             </div>
           ))}
         </div>
@@ -302,14 +302,14 @@ const Portfolio = () => {
         )}
 
         {/* CTA Section */}
-        <div className="mt-20 text-center bg-linear-to-r from-slate-900 via-blue-900 to-slate-900 rounded-2xl p-12 text-white">
+        <div className="mt-20 text-center bg-linear-to-r from-slate-900 via-[#2780da]/30 to-slate-900 rounded-2xl p-12 text-white">
           <h3 className="text-3xl font-bold mb-4">Gostou do que viu?</h3>
           <p className="text-xl mb-8 opacity-90">
             Seu projeto pode ser o próximo desta lista. Vamos conversar!
           </p>
           <button
             onClick={() => navigate("/contato")}
-            className="px-8 py-4 bg-white text-blue-900 font-semibold rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
+            className="px-8 py-4 bg-white text-[#2780da] font-semibold rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
           >
             Iniciar Meu Projeto
           </button>
@@ -318,25 +318,25 @@ const Portfolio = () => {
         {/* Stats Bar */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="text-center">
-            <div className="text-4xl font-bold bg-linear-to-r from-white to-blue-600 bg-clip-text text-transparent mb-2">
+            <div className="text-4xl font-bold bg-linear-to-r from-white to-[#38c2f3] bg-clip-text text-transparent mb-2">
               50+
             </div>
             <div className="text-gray-400 text-sm">Projetos Completos</div>
           </div>
           <div className="text-center">
-            <div className="text-4xl font-bold bg-linear-to-r from-white to-blue-600 bg-clip-text text-transparent mb-2">
+            <div className="text-4xl font-bold bg-linear-to-r from-white to-[#38c2f3] bg-clip-text text-transparent mb-2">
               40+
             </div>
             <div className="text-gray-400 text-sm">Clientes Felizes</div>
           </div>
           <div className="text-center">
-            <div className="text-4xl font-bold bg-linear-to-r from-white to-blue-600 bg-clip-text text-transparent mb-2">
+            <div className="text-4xl font-bold bg-linear-to-r from-white to-[#38c2f3] bg-clip-text text-transparent mb-2">
               5
             </div>
             <div className="text-gray-400 text-sm">Anos de Experiência</div>
           </div>
           <div className="text-center">
-            <div className="text-4xl font-bold bg-linear-to-r from-white to-blue-600 bg-clip-text text-transparent mb-2">
+            <div className="text-4xl font-bold bg-linear-to-r from-white to-[#38c2f3] bg-clip-text text-transparent mb-2">
               99%
             </div>
             <div className="text-gray-400 text-sm">Satisfação</div>
@@ -379,7 +379,7 @@ const Portfolio = () => {
               {/* Header */}
               <div className="mb-6">
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-sm font-semibold border border-purple-500/30">
+                  <span className="px-3 py-1 bg-[#f9b121]/20 text-[#f9b121] rounded-full text-sm font-semibold border border-[#f9b121]/30">
                     {selectedProject.category}
                   </span>
                   <span className="text-gray-400 text-sm">
@@ -514,7 +514,7 @@ const Portfolio = () => {
                           onClick={() => setCurrentImageIndex(index)}
                           className={`shrink-0 w-20 h-20 rounded-lg overflow-hidden border-2 transition-all duration-200 ${
                             currentImageIndex === index
-                              ? "border-purple-500 scale-105"
+                              ? "border-[#2780da] scale-105"
                               : "border-slate-700 hover:border-slate-500"
                           }`}
                         >
@@ -549,7 +549,7 @@ const Portfolio = () => {
                   {selectedProject.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-4 py-2 bg-slate-800 text-purple-400 rounded-lg text-sm font-medium border border-slate-700"
+                      className="px-4 py-2 bg-slate-800 text-[#38c2f3] rounded-lg text-sm font-medium border border-slate-700"
                     >
                       {tag}
                     </span>
@@ -564,7 +564,7 @@ const Portfolio = () => {
                     closeProjectModal();
                     navigate("/contato");
                   }}
-                  className="w-full py-4 bg-linear-to-r from-purple-600 to-pink-600 text-white font-semibold rounded-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
+                  className="w-full py-4 bg-linear-to-r from-[#f35f36] to-[#f9b121] text-white font-semibold rounded-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300"
                 >
                   Quero um projeto assim!
                 </button>

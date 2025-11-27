@@ -8,14 +8,14 @@ const About = () => {
       title: "Design Moderno",
       description:
         "Interfaces elegantes e intuitivas que encantam usuários e fortalecem sua marca.",
-      color: "from-blue-500 to-cyan-500",
+      color: "from-[#2780da] to-[#38c2f3]",
     },
     {
       icon: "⚡",
       title: "Performance",
       description:
         "Sites ultra-rápidos otimizados para SEO e experiência do usuário impecável.",
-      color: "from-purple-500 to-pink-500",
+      color: "from-[#f35f36] to-[#f9b121]",
     },
     {
       icon: "📱",
@@ -56,12 +56,12 @@ const About = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <span className="inline-block bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+          <span className="inline-block bg-[#2780da]/10 text-[#2780da] px-4 py-2 rounded-full text-sm font-semibold mb-4">
             Sobre Mim
           </span>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
             Transformando código em
-            <span className="bg-linear-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-[#2780da] to-[#38c2f3] bg-clip-text text-transparent">
               {" "}
               experiências digitais
             </span>
@@ -74,7 +74,7 @@ const About = () => {
           <div className="space-y-6">
             <div className="relative">
               {/* Decorative Element */}
-              <div className="absolute -left-4 top-0 w-1 h-full bg-linear-to-b from-blue-500 to-cyan-500 rounded-full"></div>
+              <div className="absolute -left-4 top-0 w-1 h-full bg-linear-to-b from-[#2780da] to-[#38c2f3] rounded-full"></div>
 
               <div className="pl-8">
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">
@@ -83,7 +83,7 @@ const About = () => {
 
                 <div className="space-y-4 text-gray-600 leading-relaxed">
                   <p>
-                    Há <span className="font-bold text-blue-600">5 anos</span>,
+                    Há <span className="font-bold text-[#2780da]">5 anos</span>,
                     mergulhei no universo do desenvolvimento web e desde então
                     tenho transformado ideias em produtos digitais que fazem a
                     diferença.
@@ -130,7 +130,7 @@ const About = () => {
                 {techStack.map((tech) => (
                   <span
                     key={tech}
-                    className="px-4 py-2 bg-white border border-gray-200 rounded-lg text-sm font-medium text-gray-700 hover:border-blue-500 hover:text-blue-600 transition-colors duration-200"
+                    className="px-4 py-2 bg-white border border-gray-200 rounded-lg text-sm font-medium text-gray-700 hover:border-[#2780da] hover:text-[#2780da] transition-colors duration-200"
                   >
                     {tech}
                   </span>
@@ -149,7 +149,7 @@ const About = () => {
                   className="bg-white p-6 rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow duration-300"
                   style={{ animationDelay: `${index * 100}ms` }}
                 >
-                  <div className="text-3xl font-bold bg-linear-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent mb-2">
+                  <div className="text-3xl font-bold bg-linear-to-r from-[#2780da] to-[#38c2f3] bg-clip-text text-transparent mb-2">
                     {stat.value}
                   </div>
                   <div className="text-sm text-gray-600">{stat.label}</div>
@@ -236,7 +236,7 @@ const About = () => {
                 {/* Hover Arrow */}
                 <div className="absolute bottom-6 right-6 transform translate-x-2 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-300">
                   <svg
-                    className="w-6 h-6 text-blue-600"
+                    className="w-6 h-6 text-[#2780da]"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -261,7 +261,7 @@ const About = () => {
           </p>
           <button
             onClick={() => navigate("/contato")}
-            className="px-8 py-4 bg-linear-to-r from-blue-600 to-cyan-600 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
+            className="px-8 py-4 bg-linear-to-r from-[#2780da] to-[#38c2f3] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300"
           >
             Vamos conversar sobre seu projeto
           </button>

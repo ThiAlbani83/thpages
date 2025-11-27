@@ -1,29 +1,43 @@
-import Menu from "./Menu";
-import Button from "./Button";
+import Menu, { MobileMenu } from "./Menu";
+import logo from "../assets/logo.svg";
 
 const Navbar = () => {
-  const handleContact = () => {
-    // Adicione aqui a lógica de contato (ex: scroll para seção de contato, abrir modal, etc)
-    console.log("Botão de contato clicado");
-  };
+  const leftMenuItems = [
+    { label: "Início", href: "/" },
+    { label: "Sobre", href: "#about" },
+  ];
+
+  const rightMenuItems = [
+    { label: "Serviços", href: "#services" },
+    { label: "Portfolio", href: "#portfolio" },
+  ];
 
   return (
     <header className="bg-white shadow-sm sticky top-0 z-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 relative">
-          {/* Logo */}
+      <div className="max-w-7xl mx-auto py-0 px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between md:justify-center md:gap-16 relative">
+          {/* Menu Mobile */}
+          <MobileMenu />
+
+          {/* Menu Esquerdo - Desktop */}
+          <div className="hidden md:block">
+            <Menu items={leftMenuItems} position="left" />
+          </div>
+
+          {/* Logo Centralizado */}
           <div className="shrink-0">
-            <a href="#home" className="text-2xl font-bold text-blue-600">
-              Logo
+            <a href="/" className="flex items-center">
+              <img
+                src={logo}
+                alt="Logo"
+                className="h-20 sm:h-24 md:h-28 w-auto"
+              />
             </a>
           </div>
 
-          {/* Menu e Botão de Contato */}
-          <div className="flex items-center gap-8">
-            <Menu />
-            <div className="hidden md:block">
-              <Button onClick={handleContact}>Contato</Button>
-            </div>
+          {/* Menu Direito - Desktop */}
+          <div className="hidden md:block">
+            <Menu items={rightMenuItems} position="right" />
           </div>
         </div>
       </div>

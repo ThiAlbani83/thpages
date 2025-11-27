@@ -1,10 +1,26 @@
 import { useState } from "react";
 
-const Menu = () => {
+const Menu = ({ items, position = "left" }) => {
+  return (
+    <nav className="hidden md:flex gap-8">
+      {items.map((item) => (
+        <a
+          key={item.label}
+          href={item.href}
+          className="text-gray-700 hover:text-[#2780da] font-medium transition-colors duration-200"
+        >
+          {item.label}
+        </a>
+      ))}
+    </nav>
+  );
+};
+
+export const MobileMenu = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const menuItems = [
-    { label: "Início", href: "#home" },
+    { label: "Início", href: "/" },
     { label: "Sobre", href: "#about" },
     { label: "Serviços", href: "#services" },
     { label: "Portfolio", href: "#portfolio" },
@@ -35,29 +51,16 @@ const Menu = () => {
         ></span>
       </button>
 
-      {/* Menu desktop */}
-      <nav className="hidden md:flex gap-8">
-        {menuItems.map((item) => (
-          <a
-            key={item.label}
-            href={item.href}
-            className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200"
-          >
-            {item.label}
-          </a>
-        ))}
-      </nav>
-
       {/* Menu mobile */}
       {isOpen && (
-        <nav className="absolute top-full left-0 w-full bg-white shadow-lg md:hidden">
+        <nav className="absolute top-full left-0 w-full bg-white shadow-lg md:hidden z-50">
           <div className="flex flex-col py-4">
             {menuItems.map((item) => (
               <a
                 key={item.label}
                 href={item.href}
                 onClick={() => setIsOpen(false)}
-                className="px-6 py-3 text-gray-700 hover:bg-gray-100 hover:text-blue-600 font-medium transition-colors duration-200"
+                className="px-6 py-3 text-gray-700 hover:bg-gray-100 hover:text-[#2780da] font-medium transition-colors duration-200"
               >
                 {item.label}
               </a>

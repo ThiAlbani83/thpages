@@ -143,13 +143,13 @@ const Contact = () => {
         {/* Hero Section */}
         <div className="text-center mb-12">
           <div className="inline-block mb-4">
-            <span className="bg-blue-500/20 text-blue-300 px-4 py-2 rounded-full text-sm font-semibold border border-blue-500/30">
+            <span className="bg-[#2780da]/20 text-[#38c2f3] px-4 py-2 rounded-full text-sm font-semibold border border-[#2780da]/30">
               🚀 Comece Seu Projeto
             </span>
           </div>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Vamos construir algo
-            <span className="bg-linear-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-[#2780da] to-[#38c2f3] bg-clip-text text-transparent">
               {" "}
               incrível juntos
             </span>
@@ -168,7 +168,7 @@ const Contact = () => {
           {/* Personal Information */}
           <div>
             <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
-              <span className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm">
+              <span className="w-8 h-8 bg-[#2780da] text-white rounded-full flex items-center justify-center text-sm">
                 1
               </span>
               Informações Pessoais
@@ -188,7 +188,7 @@ const Contact = () => {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200"
                   placeholder="João Silva"
                 />
               </div>
@@ -206,7 +206,7 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200"
                   placeholder="joao@exemplo.com"
                 />
               </div>
@@ -224,7 +224,7 @@ const Contact = () => {
                   value={formData.phone}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200"
                   placeholder="(11) 99999-9999"
                 />
               </div>
@@ -241,7 +241,7 @@ const Contact = () => {
                   name="company"
                   value={formData.company}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200"
                   placeholder="Minha Empresa Ltda"
                 />
               </div>
@@ -251,7 +251,7 @@ const Contact = () => {
           {/* Project Details */}
           <div className="border-t border-gray-200 pt-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
-              <span className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm">
+              <span className="w-8 h-8 bg-[#2780da] text-white rounded-full flex items-center justify-center text-sm">
                 2
               </span>
               Detalhes do Projeto
@@ -270,7 +270,7 @@ const Contact = () => {
                   value={formData.projectType}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200"
                 >
                   <option value="">Selecione uma opção</option>
                   {projectTypes.map((type) => (
@@ -295,7 +295,7 @@ const Contact = () => {
                     value={formData.budget}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200"
                   >
                     <option value="">Selecione uma faixa</option>
                     {budgetRanges.map((range) => (
@@ -319,7 +319,7 @@ const Contact = () => {
                     value={formData.deadline}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200"
                     placeholder="Ex: 30 dias, 2 meses"
                   />
                 </div>
@@ -339,7 +339,7 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   rows="6"
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200 resize-none"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200 resize-none"
                   placeholder="Conte-nos sobre seu projeto, objetivos, público-alvo e qualquer outra informação relevante..."
                 />
               </div>
@@ -349,7 +349,7 @@ const Contact = () => {
           {/* Features */}
           <div className="border-t border-gray-200 pt-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
-              <span className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm">
+              <span className="w-8 h-8 bg-[#2780da] text-white rounded-full flex items-center justify-center text-sm">
                 3
               </span>
               Funcionalidades Desejadas
@@ -363,15 +363,15 @@ const Contact = () => {
                   key={feature}
                   className={`flex items-center gap-3 p-4 border rounded-lg cursor-pointer transition-all duration-200 ${
                     formData.features.includes(feature)
-                      ? "border-blue-500 bg-blue-50"
-                      : "border-gray-300 hover:border-blue-300"
+                      ? "border-[#2780da] bg-[#2780da]/5"
+                      : "border-gray-300 hover:border-[#2780da]/50"
                   }`}
                 >
                   <input
                     type="checkbox"
                     checked={formData.features.includes(feature)}
                     onChange={() => handleFeatureToggle(feature)}
-                    className="w-5 h-5 text-blue-600 rounded focus:ring-2 focus:ring-blue-500"
+                    className="w-5 h-5 text-[#2780da] rounded focus:ring-2 focus:ring-[#2780da]"
                   />
                   <span className="text-sm text-gray-700">{feature}</span>
                 </label>
@@ -382,7 +382,7 @@ const Contact = () => {
           {/* Additional Information */}
           <div className="border-t border-gray-200 pt-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
-              <span className="w-8 h-8 bg-blue-600 text-white rounded-full flex items-center justify-center text-sm">
+              <span className="w-8 h-8 bg-[#2780da] text-white rounded-full flex items-center justify-center text-sm">
                 4
               </span>
               Informações Adicionais
@@ -401,7 +401,7 @@ const Contact = () => {
                       checked={formData.hasDesign === "yes"}
                       onChange={handleChange}
                       required
-                      className="w-4 h-4 text-blue-600 focus:ring-2 focus:ring-blue-500"
+                      className="w-4 h-4 text-[#2780da] focus:ring-2 focus:ring-[#2780da]"
                     />
                     <span className="text-gray-700">Sim</span>
                   </label>
@@ -413,7 +413,7 @@ const Contact = () => {
                       checked={formData.hasDesign === "no"}
                       onChange={handleChange}
                       required
-                      className="w-4 h-4 text-blue-600 focus:ring-2 focus:ring-blue-500"
+                      className="w-4 h-4 text-[#2780da] focus:ring-2 focus:ring-[#2780da]"
                     />
                     <span className="text-gray-700">
                       Não, preciso de design
@@ -435,7 +435,7 @@ const Contact = () => {
                   name="referenceUrl"
                   value={formData.referenceUrl}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#2780da] focus:border-transparent transition-all duration-200"
                   placeholder="https://exemplo.com"
                 />
                 <p className="text-xs text-gray-500 mt-1">
@@ -456,7 +456,7 @@ const Contact = () => {
                   ? "bg-green-600 text-white"
                   : isSubmitting
                   ? "bg-gray-400 text-white cursor-not-allowed"
-                  : "bg-linear-to-r from-blue-600 to-cyan-600 text-white hover:shadow-xl"
+                  : "bg-linear-to-r from-[#2780da] to-[#38c2f3] text-white hover:shadow-xl"
               }`}
             >
               {submitSuccess ? (

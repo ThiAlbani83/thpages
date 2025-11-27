@@ -1,6 +1,6 @@
 const Button = ({ children, onClick, variant = "primary" }) => {
   const variants = {
-    primary: "bg-blue-600 hover:bg-blue-700 text-white",
+    primary: "bg-[#2780da] hover:bg-[#1e6bc4] text-white",
     secondary: "bg-gray-600 hover:bg-gray-700 text-white",
   };
 

@@ -60,7 +60,7 @@ const Footer = () => {
           <div className="col-span-1">
             <a
               href="#home"
-              className="text-3xl font-bold bg-linear-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent mb-4 inline-block"
+              className="text-3xl font-bold bg-linear-to-r from-[#2780da] to-[#38c2f3] bg-clip-text text-transparent mb-4 inline-block"
             >
               Logo
             </a>
@@ -81,7 +81,7 @@ const Footer = () => {
                 <li key={link.name}>
                   <a
                     href={link.href}
-                    className="text-gray-400 hover:text-blue-400 transition-colors duration-200 inline-flex items-center group"
+                    className="text-gray-400 hover:text-[#38c2f3] transition-colors duration-200 inline-flex items-center group"
                   >
                     <span className="transform group-hover:translate-x-1 transition-transform duration-200">
                       {link.name}
@@ -157,7 +157,7 @@ const Footer = () => {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white transition-all duration-300 transform hover:scale-110"
+                  className="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-gray-400 hover:bg-[#2780da] hover:text-white transition-all duration-300 transform hover:scale-110"
                   aria-label={social.name}
                 >
                   {social.icon}
@@ -172,21 +172,21 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             {/* Copyright */}
             <p className="text-sm text-gray-500">
-              © {currentYear} <span className="text-blue-400">Logo</span>. Todos
-              os direitos reservados.
+              © {currentYear} <span className="text-[#38c2f3]">Logo</span>.
+              Todos os direitos reservados.
             </p>
 
             {/* Made with love */}
             <p className="text-sm text-gray-500 flex items-center gap-2">
               Desenvolvido com
               <span className="text-red-500 animate-pulse">❤️</span>e muito
-              <span className="text-blue-400">☕</span>
+              <span className="text-[#f9b121]">☕</span>
             </p>
 
             {/* Tech Stack Badge */}
             <div className="flex items-center gap-2 text-xs text-gray-500">
               <span>Powered by</span>
-              <span className="px-2 py-1 bg-slate-800 rounded text-blue-400 font-semibold">
+              <span className="px-2 py-1 bg-slate-800 rounded text-[#38c2f3] font-semibold">
                 React
               </span>
             </div>
@@ -195,7 +195,7 @@ const Footer = () => {
       </div>
 
       {/* Decorative Line */}
-      <div className="h-1 bg-linear-to-r from-blue-600 via-purple-600 to-pink-600"></div>
+      <div className="h-1 bg-linear-to-r from-[#2780da] via-[#f9b121] to-[#f35f36]"></div>
     </footer>
   );
 };
